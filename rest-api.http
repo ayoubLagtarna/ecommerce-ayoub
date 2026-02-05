@@ -1,0 +1,82 @@
+POST http://localhost:8080/AUTHENTICATION-SERVICE/auth
+Content-Type: application/x-www-form-urlencoded
+
+username = user &
+password = user
+
+###
+
+POST http://localhost:8080/AUTHENTICATION-SERVICE/auth
+Content-Type: application/x-www-form-urlencoded
+
+username = admin &
+password = admin
+
+<> 2026-02-05T015412.201.json
+<> 2026-02-05T015133.201.json
+<> 2026-02-05T014918.201.json
+<> 2026-02-05T014452.201.json
+<> 2026-02-05T014044.201.json
+<> 2026-02-05T013513.201.json
+<> 2026-02-05T013218.200.json
+
+###
+GET http://localhost:8080/PRODUCT-SERVICE/api/products
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyIiwiZXhwIjoxNzcwMjUzNDUyLCJpYXQiOjE3NzAyNTI4NTIsInNjb3BlIjoiVVNFUiJ9.5bFS0zMVFXytCGnSHfTDp5ppoL94x3ZBxaZ12hwcrTJQbYORrqPAbeAaatnUE2ueXAxsw6yf4-_TmMHXoMSDow
+
+<> 2026-02-05T015503.200.json
+<> 2026-02-05T015403.404.json
+<> 2026-02-05T015345.200.json
+<> 2026-02-05T014406.200.json
+<> 2026-02-05T014328.404.json
+<> 2026-02-05T013218.200.json
+
+###
+GET http://localhost:8080/PRODUCT-SERVICE/api/products/2
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyIiwiZXhwIjoxNzcwMjUzNDUyLCJpYXQiOjE3NzAyNTI4NTIsInNjb3BlIjoiVVNFUiJ9.5bFS0zMVFXytCGnSHfTDp5ppoL94x3ZBxaZ12hwcrTJQbYORrqPAbeAaatnUE2ueXAxsw6yf4-_TmMHXoMSDow
+
+<> 2026-02-05T015544.200.json
+<> 2026-02-05T015542.200.json
+<> 2026-02-05T015524.200.json
+<> 2026-02-05T015357.404.json
+<> 2026-02-05T015354.404.json
+<> 2026-02-05T014813.404.json
+<> 2026-02-05T014531.200.json
+<> 2026-02-05T014419.404.json
+<> 2026-02-05T014220.404.json
+<> 2026-02-05T013250.200.json
+<> 2026-02-05T013218.200.json
+
+###
+GET http://localhost:8081/api/products
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyIiwiZXhwIjoxNzcwMjUxOTc4LCJpYXQiOjE3NzAyNTEzNzgsInNjb3BlIjoiVVNFUiJ9.ri9JGqQCEoTEGbdVGiY6raJ79EFz8rvbdM0ZuQXmMIn2wgdzyN2mwuzH8zUVklomKzKWDeELEdg9teqoRp55BQ
+
+<> 2026-02-05T013106.200.json
+###
+GET http://localhost:8081/api/products/2
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyIiwiZXhwIjoxNzcwMjUxOTc4LCJpYXQiOjE3NzAyNTEzNzgsInNjb3BlIjoiVVNFUiJ9.ri9JGqQCEoTEGbdVGiY6raJ79EFz8rvbdM0ZuQXmMIn2wgdzyN2mwuzH8zUVklomKzKWDeELEdg9teqoRp55BQ
+
+<> 2026-02-05T013113.200.json
+<> 2026-02-05T012533.500.json
+<> 2026-02-05T012456.200.json
+
+###
+POST http://localhost:8090/auth
+Content-Type: application/x-www-form-urlencoded
+
+username = user &
+password = user
+
+<> 2026-02-05T012938.201.json
+<> 2026-02-05T012047.201.json
+
+###
+GET http://localhost:80
+Accept: application/json
+
+###
+
