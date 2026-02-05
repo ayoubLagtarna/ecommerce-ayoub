@@ -17,3 +17,6 @@ OpenAPI 3.0 est mis dans product-service et authentication-service
 ###  Build and Run
 Builder le projet et demarrer service par service , 
 service-config est désactivé (pas besoin de le demarrer)
+
+Point d'entrée : rest-api.http   (+ swagger-ui dispo aussi)
+
